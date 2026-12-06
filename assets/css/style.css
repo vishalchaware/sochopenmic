@@ -189,66 +189,134 @@ body {
 }
 
 .navbar .navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    margin-right: auto;
+    padding: 0;
     font-family: "Montserrat";
     font-size: 16px;
     font-weight: 600;
     letter-spacing: 0;
     color: #3c6c78 !important;
-    vertical-align: middle;
 }
 
 .navbar .navbar-brand img {
-    vertical-align: middle;
-    margin-right: 0.3em;
+    width: 40px;
+    height: auto;
+    margin-right: 10px;
 }
+
+/* Hamburger that turns into an X while the menu is open */
 
 .navbar .navbar-toggler {
+    position: relative;
+    width: 44px;
+    height: 44px;
+    margin-right: -10px;
+    padding: 0;
     border: none;
-}
-
-.navbar span.navbar-toggler-icon {
-    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(0,0,0, 0.9)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+    border-radius: 10px;
 }
 
 .navbar .navbar-toggler:focus {
     outline: none;
 }
 
-.navbar-nav {
-    text-align: center;
-    margin-top: 15px;
-    background: #fff;
-    -webkit-transition: 0.5s all ease; /* For Safari 3.1 to 6.0 */
-    transition: 0.5s all ease;
+.navbar .navbar-toggler:focus-visible {
+    box-shadow: 0 0 0 2px #b9dbdd;
+}
+
+.toggler-bar {
+    position: absolute;
+    left: 11px;
+    width: 22px;
+    height: 2px;
+    border-radius: 2px;
+    background: #2b2b2b;
+    transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.toggler-bar:nth-child(1) {
+    top: 15px;
+}
+
+.toggler-bar:nth-child(2) {
+    top: 21px;
+}
+
+.toggler-bar:nth-child(3) {
+    top: 27px;
+}
+
+.navbar-toggler[aria-expanded="true"] .toggler-bar:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+}
+
+.navbar-toggler[aria-expanded="true"] .toggler-bar:nth-child(2) {
+    opacity: 0;
+}
+
+.navbar-toggler[aria-expanded="true"] .toggler-bar:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
 }
 
 .navbar-nav .nav-item {
-    margin-right: 0;
-    margin-top: 1.5rem;
-    font-size: 0.85rem;
-    font-weight: 400;
-    text-transform: capitalize;
-    color: #2c525c;
+    margin: 0;
 }
 
-.navbar-nav .nav-item .nav-link {
-    color: #333333;
-    font-weight: 500;
-}
+/* Mobile menu: a dropdown panel of full-width rows */
 
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 767.98px) {
     .navbar {
-        /*background: rgba(255, 255, 255, 0.99) !important;*/
         padding-top: 10px;
         padding-bottom: 10px;
     }
 
     .navbar .navbar-nav {
-        padding-bottom: 25px;
+        margin-top: 12px;
+        padding: 8px;
+        background: #fff;
+        border: 1px solid #e8e8e8;
+        border-radius: 14px;
+        box-shadow: 0 14px 34px rgba(60, 108, 120, 0.14);
     }
 
-    .navbar .btn-cta {
-        padding: 0 30px;
+    .navbar .navbar-nav .nav-item + .nav-item {
+        margin-top: 2px;
+    }
+
+    .navbar .navbar-nav .btn-cta,
+    .navbar .navbar-nav .btn-cta:focus,
+    .navbar .navbar-nav .btn-cta:active {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: auto;
+        padding: 14px 16px;
+        background: transparent;
+        color: #2b2b2b !important;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 1.2;
+        letter-spacing: 0;
+        border-radius: 10px;
+        box-shadow: none;
+    }
+
+    .navbar .navbar-nav .btn-cta::after {
+        content: "\2192";
+        color: #3c6c78;
+        font-weight: 600;
+    }
+
+    .navbar .navbar-nav .btn-cta[target="_blank"]::after {
+        content: "\2197";
+    }
+
+    .navbar .navbar-nav .btn-cta:hover,
+    .navbar .navbar-nav .btn-cta[aria-current="page"] {
+        background: #e4f2f3;
+        color: #3c6c78 !important;
     }
 }
 
@@ -275,9 +343,6 @@ body {
         font-weight: 500;
     }
 
-    .navbar.past-main span.navbar-toggler-icon {
-        background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(0,0,0, 0.8)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
-    }
 
     /*----------------------------------------------------------
 --------------- Hero Home Styling Starts -------------------
@@ -492,9 +557,8 @@ body {
             margin-top: 0;
         }
 
-        .navbar-nav .nav-item {
-            margin-top: 0;
-            margin-right: 15px;
+        .navbar-nav .nav-item + .nav-item {
+            margin-left: 8px;
         }
 
         .flex-intro h2 {
