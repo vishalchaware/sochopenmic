@@ -1,0 +1,32 @@
+# Blog post list for sochopenmic.com/blog.html
+#
+# HOW TO ADD A POST
+# 1. Create a text file in blog/posts/, e.g. blog/posts/my-new-post.txt
+#    (use lowercase letters, numbers and dashes in the name, no spaces).
+# 2. Start it with these lines, then one empty line, then your post:
+#
+#       Title: My new post
+#       Date: 2027-01-15
+#       Author: Vishal
+#       Summary: One or two lines shown on the blog list (optional).
+#
+#       Your first paragraph...
+#
+# 3. Add the file name (without .txt) on its own line below.
+#
+# Posts are sorted by Date automatically (newest first), so the order here
+# doesn't matter. To hide a post, delete its line or put # in front of it.
+#
+# Formatting you can use inside a post (all optional):
+#   Empty line between paragraphs     -> new paragraph
+#   ## Heading   /   ### Smaller heading
+#   **bold**   *italic*   [link text](https://example.com)
+#   - item  (each line starting with "- " makes a bullet list)
+#   1. item (numbered list)
+#   > quote
+#   ![Caption](assets/images/photo.jpg)   (image on its own line)
+
+welcome-to-the-soch-blog
+abs-pavilion-august-2019
+chaos-theory-december-2019
+eureka-coworking-march-2020
