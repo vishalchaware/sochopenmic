@@ -1,0 +1,28 @@
+# Upcoming events for sochopenmic.com/events.html
+#
+# HOW TO ADD AN EVENT (no code needed)
+# 1. Open this file on GitHub:
+#    https://github.com/vishalchaware/sochopenmic/blob/main/events.txt
+# 2. Click the pencil icon (Edit), add your event at the bottom, then click
+#    "Commit changes". The site updates in a minute or two.
+#
+# Each event is a group of "Key: value" lines. Leave one empty line between
+# events. Only Title and Date are required; leave out any line you don't need.
+#
+#   Title: Soch Open Mic #5
+#   Date: 2027-01-15
+#   Time: 6:00 PM - 9:00 PM
+#   Venue: Chaos Theory, Dharampeth, Nagpur
+#   Map: https://maps.google.com/?q=Chaos+Theory+Nagpur
+#   Entry: Free for performers, Rs 100 for audience
+#   Register: https://forms.gle/your-form-link
+#   Details: Poetry, comedy, music and storytelling. 5 minutes per performer.
+#   Image: assets/images/event1.jpg
+#
+# Date must be YEAR-MONTH-DAY (e.g. 2027-01-15). Events are sorted by date,
+# and an event disappears from the page by itself the day after its date.
+# When there are no upcoming events, the page says so automatically.
+# Lines starting with # are ignored, so put # in front of a line to hide it.
+#
+# ----- Add events below this line -----
+
