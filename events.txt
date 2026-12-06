@@ -32,4 +32,6 @@ Time: 6:00 PM - 9:00 PM
 Venue: Mauji Cafe, Nagpur
 Map: https://www.google.com/maps/search/?api=1&query=Mauji+Cafe+Nagpur
 Entry: Free for performers and audience
+# TODO: replace the dummy link below with the real Google Form link
+Register: https://forms.gle/REPLACE-WITH-YOUR-FORM-LINK
 Details: Kick off 2027 with poetry, stand-up comedy, music and storytelling. Every performer gets 5 minutes on the mic, in Hindi, Marathi or English. First-timers are welcome. Come early to sign up for a slot.
