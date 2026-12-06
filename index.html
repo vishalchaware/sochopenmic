@@ -5,8 +5,28 @@
         <title>SOCHOPENMIC</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="description" content="Sochopenmic" />
-        <meta name="keywords" content="Sochopenmic" />
+        <meta
+            name="description"
+            content="Soch Open Mic is a Nagpur-based community giving local artists a platform to perform at open mic events."
+        />
+        <meta
+            name="keywords"
+            content="Sochopenmic, Soch Open Mic, open mic, Nagpur, poetry, comedy, music, local artists"
+        />
+        <link rel="canonical" href="https://sochopenmic.com/" />
+        <link rel="icon" type="image/png" href="assets/icons/favicon.png" />
+        <!-- Social sharing -->
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Soch Open Mic" />
+        <meta
+            property="og:description"
+            content="Open mic events in Nagpur, giving local artists a platform to perform."
+        />
+        <meta property="og:url" content="https://sochopenmic.com/" />
+        <meta
+            property="og:image"
+            content="https://sochopenmic.com/assets/images/logo.png"
+        />
         <link
             href="assets/css/bootstrap.min.css"
             rel="stylesheet"
@@ -39,7 +59,7 @@
                     <img
                         class="img-fluid"
                         src="assets/images/logo.png"
-                        alt="logo"
+                        alt="Soch Open Mic logo"
                         width="40"
                     />
                     <a class="navbar-brand ml-2" href="index.html">soch.</a>
@@ -63,7 +83,6 @@
                                 <a
                                     class="btn-cta nav-link js-scroll-trigger"
                                     href="blog.html"
-                                    target="_blank"
                                     >Blog</a
                                 >
                             </li>
@@ -72,6 +91,7 @@
                                     class="btn-cta nav-link js-scroll-trigger"
                                     href="https://www.instagram.com/sochopenmic/"
                                     target="_blank"
+                                    rel="noopener noreferrer"
                                     >Instagram</a
                                 >
                             </li>
@@ -82,8 +102,8 @@
             <!-- Navbar End -->
 
             <div id="main" class="main">
-                <div class="home">
-                    <!-- Hero Section-->
+                <!-- Hero Section -->
+                <section class="home">
                     <div class="container">
                         <div class="row text-center">
                             <div class="col-md-12">
@@ -91,7 +111,7 @@
                                     <img
                                         class="img-fluid"
                                         src="assets/images/home8.png"
-                                        alt="Home"
+                                        alt="Soch Open Mic"
                                     />
                                 </div>
                             </div>
@@ -102,16 +122,16 @@
                                         There are no upcoming events at the
                                         moment. Please check again soon...
                                     </p>
-                                    <br /> 
-                              
+                                    <br />
                                 </div>
                             </div>
                         </div>
                     </div>
-                </div>
+                </section>
                 <!-- Hero End -->
 
-                <div id="products" class="features wow fadeInDown">
+                <!-- About Section -->
+                <section id="about" class="features wow fadeInDown">
                     <div class="container-m">
                         <div class="row text-center">
                             <div class="col-md-12">
@@ -128,8 +148,8 @@
                                         community, and give local artists a
                                         platform to come and perform.
                                         <br /><br />
-                                        A day without laughter is a day
-                                        wasted(Charlie Chaplin)
+                                        &ldquo;A day without laughter is a day
+                                        wasted.&rdquo; &mdash; Charlie Chaplin
                                         <br />
                                         <br />
                                         Thank You, <br />
@@ -139,10 +159,11 @@
                             </div>
                         </div>
                     </div>
-                </div>
+                </section>
+                <!-- About End -->
 
-                <!-- Features Section -->
-                <div id="features" class="flex-split">
+                <!-- Recent Events Section -->
+                <section id="events" class="flex-split">
                     <div class="container-s">
                         <div class="flex-intro align-center wow fadeIn">
                             <h2>Recent events</h2>
@@ -152,13 +173,14 @@
                                 <img
                                     class="img-fluid"
                                     src="assets/images/event1.jpg"
-                                    alt="Feature"
+                                    alt="Soch Open Mic event at AB'S Pavilion, Nagpur"
+                                    loading="lazy"
                                 />
                             </div>
                             <div class="f-text">
                                 <div class="left-content">
                                     <p>
-                                        Date: 4 August, 2019<br />
+                                        Date: <time datetime="2019-08-04">4 August, 2019</time><br />
                                         Venue: AB'S Pavilion, Nagpur
                                     </p>
                                     <!-- <a href="#">Know more</a> -->
@@ -171,13 +193,14 @@
                                 <img
                                     class="img-fluid"
                                     src="assets/images/event2.jpg"
-                                    alt="Feature"
+                                    alt="Soch Open Mic event at Chaos Theory, Nagpur"
+                                    loading="lazy"
                                 />
                             </div>
                             <div class="f-text">
                                 <div class="left-content">
                                     <p>
-                                        Date: 14 December, 2019<br />
+                                        Date: <time datetime="2019-12-14">14 December, 2019</time><br />
                                         Venue: Chaos Theory, Nagpur
                                     </p>
                                     <!-- <a href="#">Know more</a> -->
@@ -190,13 +213,14 @@
                                 <img
                                     class="img-fluid"
                                     src="assets/images/event3.jpg"
-                                    alt="Feature"
+                                    alt="Soch Open Mic event at Eureka Coworking, Nagpur"
+                                    loading="lazy"
                                 />
                             </div>
                             <div class="f-text">
                                 <div class="left-content">
                                     <p>
-                                        Date: 15 March, 2020<br />
+                                        Date: <time datetime="2020-03-15">15 March, 2020</time><br />
                                         Venue: Eureka Coworking, Nagpur
                                     </p>
                                     <!-- <a href="#">Know more</a> -->
@@ -204,17 +228,21 @@
                             </div>
                         </div>
                     </div>
-                </div>
+                </section>
+                <!-- Recent Events End -->
 
-                <!-- Sochopenmic Footer Section -->
-                <div class="footer-sm">
+                <!-- Footer Section -->
+                <footer class="footer-sm">
                     <div class="container">
                         <div class="row">
                             <div class="col-md-4">
-                                <a class="footer-logo" href="#">sochopenmic</a>
+                                <a class="footer-logo" href="index.html">sochopenmic</a>
                             </div>
                             <div class="col-md-4">
-                                <h6>&copy; Sochopenmic 2019 Rights Reserved</h6>
+                                <h6>
+                                    &copy; 2019&ndash;<span class="js-year">2026</span>
+                                    Sochopenmic. All rights reserved.
+                                </h6>
                             </div>
                             <!-- <div class="col-md-4">
                                 <ul>
@@ -224,7 +252,8 @@
                             </div> -->
                         </div>
                     </div>
-                </div>
+                </footer>
+                <!-- Footer End -->
 
                 <!-- Scroll To Top -->
                 <div id="back-top" class="bk-top">

@@ -9,8 +9,8 @@ jQuery(function ($) {
     // on scroll,
     $(window).on("scroll", function () {
         // we round here to reduce a little workload
-        stop = Math.round($(window).scrollTop());
-        if (stop > mainbottom) {
+        var scrollTop = Math.round($(window).scrollTop());
+        if (scrollTop > mainbottom) {
             $(".navbar").addClass("past-main");
             $(".navbar").addClass("effect-main");
         } else {
@@ -20,9 +20,9 @@ jQuery(function ($) {
 
     // Collapse navbar on click
 
-    $(document).on("click.nav", ".navbar-collapse.in", function (e) {
+    $(document).on("click.nav", ".navbar-collapse.show", function (e) {
         if ($(e.target).is("a")) {
-            $(this).removeClass("in").addClass("collapse");
+            $(this).collapse("hide");
         }
     });
 
@@ -103,6 +103,10 @@ jQuery(function ($) {
             offset: 54,
         });
     })(jQuery); // End of use strict
+
+    /* ----- Footer year ----- */
+
+    $(".js-year").text(new Date().getFullYear());
 
     /* --------- Wow Init ------ */
 
