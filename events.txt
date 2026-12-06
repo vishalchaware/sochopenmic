@@ -35,3 +35,13 @@ Entry: Free for performers and audience
 # TODO: replace the dummy link below with the real Google Form link
 Register: https://forms.gle/REPLACE-WITH-YOUR-FORM-LINK
 Details: Kick off 2027 with poetry, stand-up comedy, music and storytelling. Every performer gets 5 minutes on the mic, in Hindi, Marathi or English. First-timers are welcome. Come early to sign up for a slot.
+
+Title: Shayari & Songs: Valentine's Special
+Date: 2027-02-13
+Time: 7:00 PM - 10:00 PM
+Venue: Mauji Cafe, Nagpur
+Map: https://www.google.com/maps/search/?api=1&query=Mauji+Cafe+Nagpur
+Entry: Free for performers, Rs 100 for audience (includes a cutting chai)
+# TODO: replace the dummy link below with the real Google Form link
+Register: https://forms.gle/REPLACE-WITH-YOUR-FORM-LINK
+Details: An evening of love, heartbreak and everything in between. Bring your shayari, poems, love songs or funny dating stories. 5 minutes per performer, and acoustic instruments are welcome.
