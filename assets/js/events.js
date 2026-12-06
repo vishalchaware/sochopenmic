@@ -13,6 +13,8 @@
         "August", "September", "October", "November", "December"
     ];
     var DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+    var MIC_ICON =
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3" /><path d="M5 11a7 7 0 0 0 14 0" /><path d="M12 18v4" /><path d="M8 22h8" /></svg>';
 
     var root = document.getElementById("events-root");
 
@@ -89,7 +91,7 @@
             "<span>" + html + "</span></li>";
     }
 
-    function renderEvent(ev) {
+    function renderEvent(ev, index) {
         var d = dateParts(ev.date);
         var rows = [];
         var map = safeUrl(ev.map || "");
@@ -121,6 +123,10 @@
             '<span class="event-date-day">' + d.day + "</span>" +
             "</div>" +
             '<div class="event-info">' +
+            (index === 0
+                ? '<span class="next-up"><span class="eq" aria-hidden="true">' +
+                  "<i></i><i></i><i></i><i></i></span>Next on stage</span>"
+                : "") +
             "<h2>" + escapeHtml(ev.title) + "</h2>" +
             '<ul class="event-details">' + rows.join("") + "</ul>" +
             (ev.details ? '<p class="event-text">' + escapeHtml(ev.details) + "</p>" : "") +
@@ -135,6 +141,7 @@
     function showEmpty() {
         root.innerHTML =
             '<div class="events-empty">' +
+            '<span class="mic-badge">' + MIC_ICON + "</span>" +
             "<h2>No upcoming events right now</h2>" +
             "<p>We're planning the next open mic. Follow us on " +
             '<a href="https://www.instagram.com/sochopenmic/" target="_blank" rel="noopener noreferrer">Instagram</a> ' +
