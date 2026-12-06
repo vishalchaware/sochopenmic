@@ -16,8 +16,10 @@ Static marketing site for **Soch Open Mic**, served via GitHub Pages at `sochope
 
 - **Page template**: `index.html` and `blog.html` share the same copy-pasted layout (head links, navbar, `#main` wrapper, footer, script block). There is no templating/includes — a change to the nav, footer, or asset list must be replicated across both pages by hand. The two have drifted: only `index.html` has the SEO/Open Graph/canonical meta tags, and `blog.html` body is still template placeholder content.
 - **Bootstrap 4.0** (vendored in `assets/`). Use Bootstrap 4 classes/APIs (e.g. `.show`, not Bootstrap 3's `.in`).
-- **Asset loading order** (bottom of each page): `jquery-2.1.1.js` → `popper.min.js` → `bootstrap.min.js` → `jquery.validate.min.js` → `plugins.js` → `custom.js`.
+- **Asset loading order** (bottom of each page): `jquery-2.1.1.js` → `popper.min.js` → `bootstrap.min.js` → `plugins.js` → `custom.js`.
   - `assets/js/plugins.js` is a vendored bundle (animsition, jarallax, owl carousel, isotope, wow, counterup, waypoints, easing) — don't edit it.
-  - `assets/js/custom.js` holds all site behavior and assumes a `#main` element exists (navbar `past-main` scroll effect). It also wires `.review-cards` owl carousel, `#back-top` button, and fills `.js-year` with the current year. Elements with `.wow` get scroll animations, and `.js-scroll-trigger` links smooth-scroll.
-  - Some of `custom.js` is leftover template code that targets markup no page has: scrollspy on `#mainNav`, the `#loading` preloader, `.counter`, and the `#chimp-form` newsletter that posts to `assets/php/subscribe.php`. That PHP file doesn't exist, and GitHub Pages can't run PHP anyway, so a working form needs a third-party endpoint.
-  - Site styles live in `assets/css/style.css`; other CSS files are vendored. Its reset treats `div`, `section`, and `footer` identically, so swapping those tags doesn't change layout.
+  - `assets/js/custom.js` holds all site behavior and assumes a `#main` element exists (navbar `past-main` scroll effect). It also drives the `#back-top` button, smooth-scrolls `.js-scroll-trigger` links, fills `.js-year` with the current year, and starts WOW.js for `.wow` elements.
+  - `assets/css/animate.css` is trimmed to only `fadeIn`/`fadeInDown`. Using another animate.css class with `.wow` requires adding its `@keyframes` there.
+  - There is no form handling: GitHub Pages can't run server code, so any form needs a third-party endpoint.
+  - Site styles live in `assets/css/style.css`; other CSS files are vendored. It was pruned to only rules the pages use, so styling new markup usually means adding CSS. Its reset treats `div`, `section`, and `footer` identically, so swapping those tags doesn't change layout.
+- **Images**: size images to about 2× their display width before committing. Event photos display about 430px wide, so 1000px wide is enough; the hero image is capped at 720px. Add `width`/`height` attributes to every `<img>`.
